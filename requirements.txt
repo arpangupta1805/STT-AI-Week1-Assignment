@@ -1,0 +1,20 @@
+# Core dependencies for API requests and data handling
+requests>=2.31.0          # HTTP library for making API calls to OMDb and TMDb
+python-dotenv>=1.0.0      # Load environment variables from .env file for API keys
+
+# Data processing and analysis
+pandas>=2.1.0             # Data manipulation, cleaning, and CSV handling
+numpy>=1.24.0             # Numerical operations and array handling
+
+# Visualization and reporting
+matplotlib>=3.7.0         # Basic plotting and visualization
+seaborn>=0.12.0           # Advanced statistical visualizations
+reportlab>=4.0.0          # PDF report generation for EDA results
+
+# Async operations (for bonus task)
+httpx>=0.25.0             # Async HTTP client for concurrent API requests
+aiohttp>=3.9.0            # Alternative async HTTP library
+
+# Development and testing (optional)
+pytest>=7.4.0             # Testing framework
+flake8>=6.1.0             # Code style checker (PEP 8 compliance)

@@ -1,0 +1,44 @@
+# macOS
+.DS_Store
+
+# Environment variables
+.env
+.env.local
+
+# Python virtual environment
+.venv
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Data files (too large for git)
+data/raw/*.json
+data/processed/*.json
+data/processed/*.csv
+data/final/*.csv
+
+# Reports
+reports/*.pdf
+reports/*.txt
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
